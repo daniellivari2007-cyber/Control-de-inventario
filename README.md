@@ -1,7 +1,7 @@
 # Caso 4 - Control de Inventario
 
 **Nombre:** Daniel Livari Sanchez
-**Matricula:** 2025-367
+**Matricula:** 2025-3676
 
 ## Descripcion del programa
 
