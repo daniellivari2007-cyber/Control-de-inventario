@@ -7,8 +7,6 @@
 
 Este programa es para el almacen "La Economica". Sirve para controlar las entradas y salidas de un producto y saber cuando hay que reponerlo.
 
-Esta hecho en C# con Windows Forms, en un solo formulario (frmInventario). Use ErrorProvider para mostrar los errores en los campos y MessageBox para los mensajes.
-
 Las reglas que sigue el programa son:
 - Una salida no puede ser mayor que la existencia.
 - Hay que reponer cuando la existencia es menor o igual al minimo.
